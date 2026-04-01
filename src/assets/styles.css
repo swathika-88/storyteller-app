@@ -1,0 +1,120 @@
+/* Streamlit Global Styles Overlay */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+    color: #e2e8f0;
+}
+
+/* Base background with subtle gradient */
+.stApp {
+    background: radial-gradient(circle at top, #1a202c 0%, #0f172a 100%);
+    background-attachment: fixed;
+}
+
+/* Headings */
+h1, h2, h3 {
+    background: -webkit-linear-gradient(45deg, #a78bfa, #818cf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+/* Glassmorphism for story containers & sidebars */
+div[data-testid="stSidebar"] {
+    background-color: rgba(30, 41, 59, 0.6);
+    backdrop-filter: blur(16px);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stChatMessage {
+    background: rgba(30, 41, 59, 0.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom Buttons - Primary style */
+.stButton > button {
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.6rem 1.2rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(139, 92, 246, 0.5);
+    color: white;
+    border-color: transparent;
+}
+
+.stButton > button:active {
+    transform: translateY(0);
+}
+
+/* Input Fields */
+div[data-baseweb="input"] > div, div[data-baseweb="textarea"] > textarea {
+    background-color: rgba(15, 23, 42, 0.5) !important;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    transition: all 0.2s;
+}
+
+div[data-baseweb="input"] > div:hover, div[data-baseweb="textarea"] > textarea:hover {
+    border-color: #8b5cf6;
+}
+
+div[data-baseweb="input"] > div:focus-within, div[data-baseweb="textarea"] > textarea:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.3);
+}
+
+/* Expander styling */
+.streamlit-expanderHeader {
+    background-color: rgba(30, 41, 59, 0.4);
+    border-radius: 8px;
+}
+
+/* Divider styling */
+hr {
+    border-color: rgba(255,255,255,0.05);
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #0f172a; 
+}
+::-webkit-scrollbar-thumb {
+    background: #475569; 
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #64748b; 
+}
+
+/* Story Text specific styling */
+.story-text {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #f1f5f9;
+    letter-spacing: 0.01em;
+}
+.user-contribution {
+    color: #a78bfa;
+    font-weight: 600;
+}
+.ai-contribution {
+    color: #e2e8f0;
+}
